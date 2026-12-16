@@ -20,7 +20,7 @@ export class LoginPage {
         page.getByRole('button', { name: 'Submit' })
 
         this.errorMessage =
-        page.locator('[data-test="error"');
+        page.locator('[data-test="error"]');
     }
 
     async goto() {
