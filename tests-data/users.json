@@ -1,0 +1,18 @@
+{
+    "LoginUser" : {
+        "email" : "erinadwii8@gmail.com",
+        "password": "Masuk123"
+    },
+
+    "AddUser" : {
+        "firstName" : "Erina",
+        "lastName": "Dwi",
+        "email": "erinadwii8@gmail.com",
+        "password": "Masuk123"
+    },
+
+    "IncorrectPassword": {
+        "email": "erinadwii8@gmail.com",
+        "password":"Salah123"
+    }
+}
